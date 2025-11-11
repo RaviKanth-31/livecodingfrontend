@@ -1,0 +1,54 @@
+body { font-family: Inter, Arial, sans-serif; margin: 0; padding: 0; }
+.app {
+  display: flex;
+  height: 100vh;
+  gap: 12px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+.left {
+  flex: 1 1 65%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.right {
+  flex: 1 1 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.controls {
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+.small {
+  font-size: 0.9rem;
+}
+.editorWrap {
+  flex: 1 1 auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.output {
+  flex: 1 1 auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px;
+  white-space: pre-wrap;
+  background:#fafafa;
+  overflow:auto;
+}
+.peers {
+  border:1px solid #ddd;
+  padding:8px;
+  border-radius:6px;
+  max-height:200px;
+  overflow:auto;
+}
+.status {
+  font-size: 0.85rem;
+  color: #666;
+}
